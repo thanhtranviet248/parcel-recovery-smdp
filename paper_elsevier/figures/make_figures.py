@@ -43,7 +43,7 @@ def same_day():
         ax.set_xticks(x, [r['days_waited'] if i < len(d) - 1 else r['days_waited'].rstrip('+') + '+' for i, r in enumerate(d)])
         ax.grid(axis='y', color=GRID, lw=.6); ax.set_axisbelow(True)
         ax.set_title(title); ax.set_xlabel('Midnights already spent in the stage')
-    axs[0].set_ylabel('Relative chance of leaving\nthe stage that day (log scale)')
+    axs[0].set_ylabel('Relative probability of leaving\nthe stage that day (log scale)')
     fig.tight_layout(w_pad=2.5); save(fig, 'same_day')
 
 
@@ -51,7 +51,7 @@ def scarcity():
     d = json.load(open(ROOT / 'results/fleet/random.json', encoding='utf8'))
     fig, axs = plt.subplots(1, 2, figsize=(6.8, 2.8))
     for ax, stat, title in [(axs[0], 'median', '(a) Median'), (axs[1], 'p90', '(b) 90th percentile')]:
-        for w, c, m, lab in [('duration', BLUE, 'o', 'Waiting lowers the chances'), ('types', ORANGE, 's', 'Hidden parcel types')]:
+        for w, c, m, lab in [('duration', BLUE, 'o', 'Waiting lowers the probabilities'), ('types', ORANGE, 's', 'Hidden parcel types')]:
             v = d['summary'][w]['relative'][stat]
             x = [float(k) for k in v if float(k) <= 2]
             ax.plot(x, [v[k] for k in v if float(k) <= 2], color=c, marker=m, ms=5, lw=2, label=lab)
@@ -69,7 +69,7 @@ def regions():
     lams = np.linspace(0, 2, 161)
     cols = [GRID, BLUE, ORANGE, AQUA]
     fig, axs = plt.subplots(1, 2, figsize=(6.8, 2.8), sharey=True)
-    for ax, w, title in [(axs[0], duration_world(), '(a) Waiting lowers the chances'), (axs[1], types_world(**TYPES), '(b) Hidden parcel types')]:
+    for ax, w, title in [(axs[0], duration_world(), '(a) Waiting lowers the probabilities'), (axs[1], types_world(**TYPES), '(b) Hidden parcel types')]:
         M = solve(w, lams)[:, 0, :11].argmin(-1)
         R = M == 1
         assert not (R[1:] & ~R[:-1]).any(), 'reattempt region is not ordered in the price'

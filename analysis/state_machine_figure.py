@@ -54,7 +54,7 @@ arrow((60, 31), (60, 21), ORANGE, "Return", (59, 26), True, 0, "right")
 arrow((79, 16.5), (67, 16.5), ORANGE, "not collected", (73, 18.4), True)
 arrow((91, 21), (99, 31), ORANGE, "collected\nu(n, a)", (97, 25), True, 0, "left")
 
-ax.text(30, 28, "Chance of arriving\nrises with time waited", ha="center", va="top", fontsize=9, color=GREY, linespacing=1.3)
+ax.text(30, 28, "Probability of arriving\nrises with time waited", ha="center", va="top", fontsize=9, color=GREY, linespacing=1.3)
 ax.text(1, 17.5, "n   failed attempts so far\na   days since the last event", fontsize=9, color=INK, va="center", linespacing=1.6)
 for y, c, d, t in ((4.6, BLUE, False, "Timing observed in JD.com records"), (1.4, ORANGE, True, "Assumed: not in JD.com records")):
     ax.plot([1, 7], [y, y], color=c, lw=1.6, ls=(0, (5, 3)) if d else "-")
