@@ -1,4 +1,5 @@
-"""Draws the result figures of the paper from the files in results/. Run from the project root."""
+"""Draws the result figures of the paper from the files in results/.
+Run from the project root: python analysis/make_figures.py [output folder, default figures/]"""
 import csv, glob, json, sys
 from pathlib import Path
 import numpy as np
@@ -8,9 +9,10 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'analysis'))
-OUT = Path(__file__).resolve().parent
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'figures'
+OUT.mkdir(parents=True, exist_ok=True)
 BLUE, ORANGE, AQUA, YELLOW = '#257de0', '#f47230', '#00b894', '#f2a600'
 INK, MUTED, GRID, AXIS = '#191919', '#666666', '#e7e7e7', '#c2c2c2'
 plt.rcParams.update({'font.family': 'sans-serif', 'font.sans-serif': ['Arial', 'DejaVu Sans'], 'font.size': 9,

@@ -23,7 +23,7 @@ All other experiments use simulated or computed data only and need no input file
 | Section 7, 20 to 60 zones | `analysis/route_large.py`, `analysis/route_large_run.py`, `analysis/route_large_fine.py`, `analysis/route_large_fine_compare.py`, `analysis/route_large_summary.py` | `results/route_large/` |
 | Section 7, reinforcement learning | `analysis/route_rl.py`, `analysis/route_queue.py`, `analysis/route_rl_summary.py` | `results/route_large/rl*/` |
 | Appendix A, numerical checks of the propositions | `analysis/proof_checks.py`, `analysis/ordering_counterexample.py`, `analysis/ordering_ordered_types.py` | `results/proofs/` |
-| Result figures | `paper_springer/figures/make_figures.py` | `paper_springer/figures/` |
+| Result figures | `analysis/make_figures.py` | `figures/` |
 
 The design of the large-tour and learning experiments was written before any result was seen: `docs/large_route_design.md`.
 

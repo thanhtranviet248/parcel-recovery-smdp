@@ -6,11 +6,6 @@
 !/requirements.txt
 !/analysis/
 !/results/
-!/paper_springer/
-/paper_springer/*
-!/paper_springer/figures/
-/paper_springer/figures/*
-!/paper_springer/figures/make_figures.py
 !/docs/
 /docs/*
 !/docs/large_route_design.md
