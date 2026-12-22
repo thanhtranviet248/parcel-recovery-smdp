@@ -1,0 +1,22 @@
+# Only the code, the aggregated results and the figure script are published.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/analysis/
+!/results/
+!/paper_elsevier/
+/paper_elsevier/*
+!/paper_elsevier/figures/
+/paper_elsevier/figures/*
+!/paper_elsevier/figures/make_figures.py
+!/docs/
+/docs/*
+!/docs/large_route_design.md
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+# Raw JD.com records may not be redistributed.
+data/

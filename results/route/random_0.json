@@ -1,0 +1,182 @@
+[
+ {
+  "seed": 0,
+  "scale": 0.3550865381266312,
+  "C": 5,
+  "h": 0.6550030848537486,
+  "cD": 2.6604920562234775,
+  "B": 14.95050311777832,
+  "optimum": 3.575635033376548,
+  "states_with_reattempts": 0.9997037037037036,
+  "bound_below": 4.529,
+  "gap": {
+   "price, blind to routes": 0.0001,
+   "price, true tour today": 0.0,
+   "zone prices from the bound": 0.0,
+   "zone prices, tuned": 0.0,
+   "myopic": 149.5051,
+   "price, true tour today + one improvement": 0.0001,
+   "zone prices from the bound + one improvement": 0.0
+  }
+ },
+ {
+  "seed": 7,
+  "scale": 1.0380906338655418,
+  "C": 3,
+  "h": 0.4705768859241011,
+  "cD": 1.0837260057495204,
+  "B": 7.480001523208545,
+  "optimum": 11.474623674941125,
+  "states_with_reattempts": 0.9844444444444445,
+  "bound_below": 8.763,
+  "gap": {
+   "price, blind to routes": 4.6901,
+   "price, true tour today": 0.773,
+   "zone prices from the bound": 0.7414,
+   "zone prices, tuned": 0.5742,
+   "myopic": 33.4337,
+   "price, true tour today + one improvement": 0.095,
+   "zone prices from the bound + one improvement": 0.0928
+  }
+ },
+ {
+  "seed": 14,
+  "scale": 0.7645603412297806,
+  "C": 2,
+  "h": 0.5922158627414299,
+  "cD": 3.9859746611393376,
+  "B": 12.11811638107588,
+  "optimum": 6.463793735793569,
+  "states_with_reattempts": 0.9976296296296296,
+  "bound_below": 15.385,
+  "gap": {
+   "price, blind to routes": 3.2228,
+   "price, true tour today": 0.0098,
+   "zone prices from the bound": 0.1068,
+   "zone prices, tuned": 0.0357,
+   "myopic": 42.7281,
+   "price, true tour today + one improvement": 0.0,
+   "zone prices from the bound + one improvement": 0.0001
+  }
+ },
+ {
+  "seed": 21,
+  "scale": 1.2395740405213085,
+  "C": 4,
+  "h": 0.3555685177165133,
+  "cD": 1.0987053323478735,
+  "B": 5.649086465780255,
+  "optimum": 3.118465667446154,
+  "states_with_reattempts": 0.0,
+  "bound_below": 0.0,
+  "gap": {
+   "price, blind to routes": 0.0,
+   "price, true tour today": 0.0,
+   "zone prices from the bound": 0.0,
+   "zone prices, tuned": 0.0,
+   "myopic": 9.4577,
+   "price, true tour today + one improvement": 0.0,
+   "zone prices from the bound + one improvement": 0.0
+  }
+ },
+ {
+  "seed": 28,
+  "scale": 0.12818679247341697,
+  "C": 5,
+  "h": 1.1929146024427932,
+  "cD": 2.3111794770604126,
+  "B": 8.700184525768499,
+  "optimum": 12.261916676070271,
+  "states_with_reattempts": 0.981037037037037,
+  "bound_below": 0.223,
+  "gap": {
+   "price, blind to routes": 0.0,
+   "price, true tour today": 0.0,
+   "zone prices from the bound": 0.0,
+   "zone prices, tuned": 0.0,
+   "myopic": 17.2783,
+   "price, true tour today + one improvement": 0.0,
+   "zone prices from the bound + one improvement": 0.0
+  }
+ },
+ {
+  "seed": 35,
+  "scale": 0.5450104552642173,
+  "C": 5,
+  "h": 0.4014776764859814,
+  "cD": 1.4361422838421114,
+  "B": 10.53982856519503,
+  "optimum": 9.770617813334951,
+  "states_with_reattempts": 0.2522962962962963,
+  "bound_below": 0.173,
+  "gap": {
+   "price, blind to routes": 0.02,
+   "price, true tour today": 0.0199,
+   "zone prices from the bound": 0.0012,
+   "zone prices, tuned": 0.0039,
+   "myopic": 0.02,
+   "price, true tour today + one improvement": 0.0,
+   "zone prices from the bound + one improvement": -0.0
+  }
+ },
+ {
+  "seed": 42,
+  "scale": 0.30591238935431064,
+  "C": 4,
+  "h": 0.5158848531653751,
+  "cD": 2.1475481226954054,
+  "B": 9.218043312669215,
+  "optimum": 5.013101012733369,
+  "states_with_reattempts": 0.9813333333333333,
+  "bound_below": 2.212,
+  "gap": {
+   "price, blind to routes": 0.6948,
+   "price, true tour today": 0.2491,
+   "zone prices from the bound": 0.1298,
+   "zone prices, tuned": 0.1501,
+   "myopic": 18.5779,
+   "price, true tour today + one improvement": 0.0004,
+   "zone prices from the bound + one improvement": 0.0003
+  }
+ },
+ {
+  "seed": 49,
+  "scale": 0.32276267299975836,
+  "C": 2,
+  "h": 0.5164735410566075,
+  "cD": 1.42913959617663,
+  "B": 6.5310176718812,
+  "optimum": 3.395162365629501,
+  "states_with_reattempts": 0.0,
+  "bound_below": -0.0,
+  "gap": {
+   "price, blind to routes": 0.0,
+   "price, true tour today": 0.0,
+   "zone prices from the bound": 0.0,
+   "zone prices, tuned": 0.0,
+   "myopic": 0.0,
+   "price, true tour today + one improvement": 0.0,
+   "zone prices from the bound + one improvement": 0.0
+  }
+ },
+ {
+  "seed": 56,
+  "scale": 0.1105821200864021,
+  "C": 3,
+  "h": 0.6534910467252343,
+  "cD": 1.2548780436560625,
+  "B": 8.01459691538022,
+  "optimum": 3.06987369025195,
+  "states_with_reattempts": 0.9644444444444444,
+  "bound_below": 2.079,
+  "gap": {
+   "price, blind to routes": 0.1598,
+   "price, true tour today": 0.0015,
+   "zone prices from the bound": 0.0036,
+   "zone prices, tuned": 0.0005,
+   "myopic": 19.4641,
+   "price, true tour today + one improvement": 0.0,
+   "zone prices from the bound + one improvement": 0.0
+  }
+ }
+]

@@ -1,0 +1,74 @@
+{
+ "solver_diff": 0.0,
+ "duration C=10": {
+  "steady": 224.5234,
+  "dual_gap": 0.00338,
+  "price": 0.558,
+  "surge": 224.5234,
+  "surge_dual_gap": 0.0,
+  "surge_price_range": [
+   0.558,
+   0.558
+  ]
+ },
+ "duration C=40": {
+  "steady": 207.7935,
+  "dual_gap": 0.00681,
+  "price": 0.558,
+  "surge": 207.7935,
+  "surge_dual_gap": 0.0,
+  "surge_price_range": [
+   0.558,
+   0.558
+  ]
+ },
+ "duration C=70": {
+  "steady": 191.0636,
+  "dual_gap": 0.00194,
+  "price": 0.558,
+  "surge": 194.2331,
+  "surge_dual_gap": -0.0,
+  "surge_price_range": [
+   0.0,
+   0.576
+  ]
+ },
+ "types C=10": {
+  "steady": 207.8557,
+  "dual_gap": 0.0,
+  "price": 0.0,
+  "surge": 207.8557,
+  "surge_dual_gap": -0.0,
+  "surge_price_range": [
+   0.0,
+   0.0
+  ]
+ },
+ "types C=40": {
+  "steady": 207.8557,
+  "dual_gap": 0.0,
+  "price": 0.0,
+  "surge": 207.8557,
+  "surge_dual_gap": -0.0,
+  "surge_price_range": [
+   0.0,
+   0.0
+  ]
+ },
+ "types C=70": {
+  "steady": 207.8557,
+  "dual_gap": 0.0,
+  "price": 0.0,
+  "surge": 207.8557,
+  "surge_dual_gap": -0.0,
+  "surge_price_range": [
+   0.0,
+   0.0
+  ]
+ },
+ "evaluate_diff": 4.440892098500626e-16,
+ "sim z duration": -0.5,
+ "sim z types": -1.15,
+ "reattempt region grows with price (duration, arbitrary chances)": 0,
+ "same (hidden types)": 0
+}

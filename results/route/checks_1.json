@@ -1,0 +1,12 @@
+{
+ "zone states, pairs": [
+  30,
+  330
+ ],
+ "rows sum to 1": 2.220446049250313e-16,
+ "optimal vs evaluation of its policy": 4.376408568873558e-09,
+ "LP bound below optimum": true,
+ "independent parcels: difference": 8.881784197001252e-16,
+ "share of states with reattempts": 0.875,
+ "simulation z": 2.04
+}

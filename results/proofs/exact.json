@@ -1,0 +1,34 @@
+{
+ "ordering_proof_steps": {
+  "instances": 20000,
+  "largest_violation": {
+   "M_negative": 0.0,
+   "M_decreasing": 0.0,
+   "M_not_concave": 7.105427357601002e-15,
+   "ratio": 0.0,
+   "F_growth": 0.0,
+   "formula": 7.105427357601002e-15,
+   "above_B": 0.0
+  }
+ },
+ "belief": {
+  "instances": 3000,
+  "recursion_vs_sequences": 3.552713678800501e-15,
+  "easy_costs_more": 0.0,
+  "decreasing": 8.881784197001252e-16,
+  "not_concave": 5.329070518200751e-15,
+  "not_threshold": 0
+ },
+ "bound": {
+  "problems": 400,
+  "price_vectors": 24000,
+  "bound_above_optimum": 0,
+  "smallest_gap": 1.787540357853573e-11,
+  "gap_at_best_price": {
+   "median": 4.839764895179716e-09,
+   "p90": 0.14843867603857394,
+   "max": 0.6653334549139783
+  },
+  "largest_joint_problem": 360
+ }
+}

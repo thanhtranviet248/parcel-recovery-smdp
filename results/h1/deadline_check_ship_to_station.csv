@@ -1,0 +1,9 @@
+elapsed,base,model,gain_pct,lo,hi,stage
+all,full,full+u,19.458,18.268,20.676,ship_to_station
+all,full+u,full+u+e,9.2071,8.7018,9.6844,ship_to_station
+0-5 h,full,full+u,42.218,40.87,43.204,ship_to_station
+0-5 h,full+u,full+u+e,35.802,33.59,38.788,ship_to_station
+6-23 h,full,full+u,12.799,11.306,14.572,ship_to_station
+6-23 h,full+u,full+u+e,5.8554,5.1778,6.611,ship_to_station
+24+ h,full,full+u,17.412,15.412,19.115,ship_to_station
+24+ h,full+u,full+u+e,4.5872,4.2115,4.8983,ship_to_station

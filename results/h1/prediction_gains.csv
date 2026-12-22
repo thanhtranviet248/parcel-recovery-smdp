@@ -1,0 +1,65 @@
+elapsed,base,model,rows,events,days,base_logloss,gain_pct,lo,hi,stage,data
+all,const,clock,3326008,151839,21,0.1856,30.189,29.649,30.72,ship_to_station,real
+all,clock,clock+e,3326008,151839,21,0.12957,10.996,10.086,11.689,ship_to_station,real
+all,clock,full,3326008,151839,21,0.12957,22.813,21.383,24.108,ship_to_station,real
+all,full,full+e,3326008,151839,21,0.10001,26.595,25.376,27.762,ship_to_station,real
+0-5 h,const,clock,859974,14844,21,0.097372,14.865,13.873,15.766,ship_to_station,real
+0-5 h,clock,clock+e,859974,14844,21,0.082898,38.572,37.726,39.455,ship_to_station,real
+0-5 h,clock,full,859974,14844,21,0.082898,18.065,15.904,19.963,ship_to_station,real
+0-5 h,full,full+e,859974,14844,21,0.067922,62.431,60.946,63.971,ship_to_station,real
+6-23 h,const,clock,1493428,100946,21,0.2538,35.155,34.723,35.534,ship_to_station,real
+6-23 h,clock,clock+e,1493428,100946,21,0.16458,7.5008,6.9853,8.0337,ship_to_station,real
+6-23 h,clock,full,1493428,100946,21,0.16458,32.223,30.394,33.671,ship_to_station,real
+6-23 h,full,full+e,1493428,100946,21,0.11155,17.573,16.306,19.173,ship_to_station,real
+24+ h,const,clock,972606,36049,21,0.15889,26.311,25.449,27.262,ship_to_station,real
+24+ h,clock,clock+e,972606,36049,21,0.11709,1.2756,0.70104,1.9058,ship_to_station,real
+24+ h,clock,full,972606,36049,21,0.11709,5.4771,2.9629,8.0216,ship_to_station,real
+24+ h,full,full+e,972606,36049,21,0.11068,21.11,19.069,22.787,ship_to_station,real
+all,const,clock,3347965,151605,21,0.18442,29.718,29.088,30.236,ship_to_station,"simulated, no memory"
+all,clock,clock+e,3347965,151605,21,0.12961,4.2902,3.9271,4.5551,ship_to_station,"simulated, no memory"
+all,clock,full,3347965,151605,21,0.12961,22.14,21.363,22.773,ship_to_station,"simulated, no memory"
+all,full,full+e,3347965,151605,21,0.10092,-0.089125,-0.13859,-0.044793,ship_to_station,"simulated, no memory"
+0-5 h,const,clock,769600,31385,21,0.17053,23.368,22.8,24.054,ship_to_station,"simulated, no memory"
+0-5 h,clock,clock+e,769600,31385,21,0.13068,1.9971,1.6258,2.3754,ship_to_station,"simulated, no memory"
+0-5 h,clock,full,769600,31385,21,0.13068,25.612,25.062,26.186,ship_to_station,"simulated, no memory"
+0-5 h,full,full+e,769600,31385,21,0.097209,-0.039376,-0.084399,-0.0020594,ship_to_station,"simulated, no memory"
+6-23 h,const,clock,1358031,88992,21,0.24684,35.529,35.065,35.923,ship_to_station,"simulated, no memory"
+6-23 h,clock,clock+e,1358031,88992,21,0.15914,3.7374,3.3675,4.0911,ship_to_station,"simulated, no memory"
+6-23 h,clock,full,1358031,88992,21,0.15914,22.108,21.478,22.766,ship_to_station,"simulated, no memory"
+6-23 h,full,full+e,1358031,88992,21,0.12396,-0.034203,-0.090183,0.022019,ship_to_station,"simulated, no memory"
+24+ h,const,clock,1220334,31228,21,0.12372,22.334,21.645,23.019,ship_to_station,"simulated, no memory"
+24+ h,clock,clock+e,1220334,31228,21,0.096085,7.2761,5.7596,8.5049,ship_to_station,"simulated, no memory"
+24+ h,clock,full,1220334,31228,21,0.096085,19.221,17.413,20.746,ship_to_station,"simulated, no memory"
+24+ h,full,full+e,1220334,31228,21,0.077617,-0.22603,-0.3398,-0.13063,ship_to_station,"simulated, no memory"
+all,const,clock,1143333,152225,21,0.39247,14.333,14.065,14.662,station_to_customer,real
+all,clock,clock+e,1143333,152225,21,0.33621,8.3212,8.0448,8.6562,station_to_customer,real
+all,clock,full,1143333,152225,21,0.33621,5.7446,5.2551,6.3231,station_to_customer,real
+all,full,full+e,1143333,152225,21,0.3169,5.6853,5.4198,5.9872,station_to_customer,real
+0-5 h,const,clock,707861,106722,21,0.42631,13.012,12.646,13.315,station_to_customer,real
+0-5 h,clock,clock+e,707861,106722,21,0.37084,7.2984,6.9972,7.5911,station_to_customer,real
+0-5 h,clock,full,707861,106722,21,0.37084,4.496,4.1048,4.9169,station_to_customer,real
+0-5 h,full,full+e,707861,106722,21,0.35417,5.385,5.1256,5.6578,station_to_customer,real
+6-23 h,const,clock,255079,39783,21,0.43629,18.483,17.93,19.183,station_to_customer,real
+6-23 h,clock,clock+e,255079,39783,21,0.35565,4.0994,3.7362,4.3822,station_to_customer,real
+6-23 h,clock,full,255079,39783,21,0.35565,4.8768,4.4298,5.4073,station_to_customer,real
+6-23 h,full,full+e,255079,39783,21,0.33831,3.1463,2.7351,3.5113,station_to_customer,real
+24+ h,const,clock,180393,5720,21,0.19768,12.562,11.135,13.882,station_to_customer,real
+24+ h,clock,clock+e,180393,5720,21,0.17285,29.215,26.542,31.603,station_to_customer,real
+24+ h,clock,full,180393,5720,21,0.17285,18.78,16.52,21.027,station_to_customer,real
+24+ h,full,full+e,180393,5720,21,0.14039,17.31,15.431,19.276,station_to_customer,real
+all,const,clock,1169761,152226,21,0.38669,14.549,14.315,14.824,station_to_customer,"simulated, no memory"
+all,clock,clock+e,1169761,152226,21,0.33043,1.8636,1.6992,2.0529,station_to_customer,"simulated, no memory"
+all,clock,full,1169761,152226,21,0.33043,5.3813,5.0703,5.738,station_to_customer,"simulated, no memory"
+all,full,full+e,1169761,152226,21,0.31265,-0.073028,-0.10352,-0.048345,station_to_customer,"simulated, no memory"
+0-5 h,const,clock,708441,97063,21,0.39956,12.378,12.094,12.607,station_to_customer,"simulated, no memory"
+0-5 h,clock,clock+e,708441,97063,21,0.3501,1.0755,0.98197,1.1566,station_to_customer,"simulated, no memory"
+0-5 h,clock,full,708441,97063,21,0.3501,4.3014,4.1393,4.4749,station_to_customer,"simulated, no memory"
+0-5 h,full,full+e,708441,97063,21,0.33504,-0.050346,-0.076689,-0.026591,station_to_customer,"simulated, no memory"
+6-23 h,const,clock,348673,47919,21,0.40036,19.193,18.556,19.982,station_to_customer,"simulated, no memory"
+6-23 h,clock,clock+e,348673,47919,21,0.32352,0.76993,0.6334,0.87473,station_to_customer,"simulated, no memory"
+6-23 h,clock,full,348673,47919,21,0.32352,4.1641,3.9028,4.4416,station_to_customer,"simulated, no memory"
+6-23 h,full,full+e,348673,47919,21,0.31005,-0.024744,-0.05352,0.0042025,station_to_customer,"simulated, no memory"
+24+ h,const,clock,112647,7244,21,0.26346,13.415,12.904,13.941,station_to_customer,"simulated, no memory"
+24+ h,clock,clock+e,112647,7244,21,0.22812,14.272,12.182,16.525,station_to_customer,"simulated, no memory"
+24+ h,clock,full,112647,7244,21,0.22812,21.148,18.852,23.609,station_to_customer,"simulated, no memory"
+24+ h,full,full+e,112647,7244,21,0.17987,-0.59634,-0.8474,-0.36675,station_to_customer,"simulated, no memory"

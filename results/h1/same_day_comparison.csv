@@ -1,0 +1,41 @@
+days_waited,n,raw_prob,n_compared,rr,lo,hi,stage,strata,data
+0,12568,0.53533,12421,0.79217,0.7576,0.83332,ship_to_station,place,real
+1,154007,0.63944,154007,1,1,1,ship_to_station,place,real
+2,43614,0.53776,41294,1.2423,1.189,1.3044,ship_to_station,place,real
+3,15199,0.64142,13885,1.6184,1.5146,1.7201,ship_to_station,place,real
+4+,8168,0.48849,7388,1.2136,1.052,1.4076,ship_to_station,place,real
+0,7536,0.64716,7401,1.0991,1.0826,1.1161,ship_to_station,place,"simulated, no memory"
+1,135963,0.63139,135963,1,1,1,ship_to_station,place,"simulated, no memory"
+2,39615,0.42077,37712,0.79878,0.78219,0.81747,ship_to_station,place,"simulated, no memory"
+3,19334,0.33609,17842,0.66342,0.63988,0.68965,ship_to_station,place,"simulated, no memory"
+4+,28078,0.30821,24852,0.60519,0.58151,0.63097,ship_to_station,place,"simulated, no memory"
+0,12568,0.53533,12201,0.5779,0.56207,0.59383,ship_to_station,"place, type, promise",real
+1,154007,0.63944,154007,1,1,1,ship_to_station,"place, type, promise",real
+2,43614,0.53776,37831,4.5545,4.0376,5.1998,ship_to_station,"place, type, promise",real
+3,15199,0.64142,11967,12.137,10.556,13.927,ship_to_station,"place, type, promise",real
+4+,8168,0.48849,6181,6.1986,4.9024,7.9796,ship_to_station,"place, type, promise",real
+0,7536,0.64716,7170,1.0213,1.0051,1.0388,ship_to_station,"place, type, promise","simulated, no memory"
+1,135963,0.63139,135963,1,1,1,ship_to_station,"place, type, promise","simulated, no memory"
+2,39615,0.42077,34959,1.0068,0.99567,1.0186,ship_to_station,"place, type, promise","simulated, no memory"
+3,19334,0.33609,16047,1.0129,0.98749,1.0401,ship_to_station,"place, type, promise","simulated, no memory"
+4+,28078,0.30821,21690,1.0608,1.0266,1.0972,ship_to_station,"place, type, promise","simulated, no memory"
+0,104342,0.96952,94155,1.2256,1.1927,1.2601,station_to_customer,place,real
+1,21851,0.77127,21851,1,1,1,station_to_customer,place,real
+2,4947,0.5189,4409,0.72625,0.67652,0.77512,station_to_customer,place,real
+3,2347,0.46655,2068,0.67001,0.6115,0.72597,station_to_customer,place,real
+4+,3980,0.29623,3610,0.46318,0.41805,0.50752,station_to_customer,place,real
+0,104286,0.96321,96698,1.0269,1.0231,1.0309,station_to_customer,place,"simulated, no memory"
+1,26870,0.91466,26870,1,1,1,station_to_customer,place,"simulated, no memory"
+2,2261,0.64794,2063,0.79595,0.75725,0.83058,station_to_customer,place,"simulated, no memory"
+3,780,0.33718,710,0.40668,0.35694,0.45695,station_to_customer,place,"simulated, no memory"
+4+,1705,0.27683,1595,0.33941,0.31429,0.36842,station_to_customer,place,"simulated, no memory"
+0,104342,0.96952,81322,1.1743,1.1452,1.2083,station_to_customer,"place, type, promise",real
+1,21851,0.77127,21851,1,1,1,station_to_customer,"place, type, promise",real
+2,4947,0.5189,3468,0.78394,0.72781,0.83295,station_to_customer,"place, type, promise",real
+3,2347,0.46655,1588,0.82212,0.76452,0.8714,station_to_customer,"place, type, promise",real
+4+,3980,0.29623,2576,0.72318,0.6552,0.80481,station_to_customer,"place, type, promise",real
+0,104286,0.96321,86396,1.0009,0.99784,1.0037,station_to_customer,"place, type, promise","simulated, no memory"
+1,26870,0.91466,26870,1,1,1,station_to_customer,"place, type, promise","simulated, no memory"
+2,2261,0.64794,1607,1.0132,0.9892,1.0354,station_to_customer,"place, type, promise","simulated, no memory"
+3,780,0.33718,533,0.995,0.8614,1.1492,station_to_customer,"place, type, promise","simulated, no memory"
+4+,1705,0.27683,1241,1.2112,1.0585,1.3986,station_to_customer,"place, type, promise","simulated, no memory"

@@ -1,0 +1,9 @@
+elapsed,base,model,gain_pct,lo,hi,stage
+all,full,full+u,2.2689,2.1113,2.4481,station_to_customer
+all,full+u,full+u+e,3.5134,3.3532,3.6696,station_to_customer
+0-5 h,full,full+u,1.7875,1.5547,1.9934,station_to_customer
+0-5 h,full+u,full+u+e,3.7027,3.5276,3.857,station_to_customer
+6-23 h,full,full+u,0.99464,0.75387,1.2057,station_to_customer
+6-23 h,full+u,full+u+e,2.1485,1.9575,2.3346,station_to_customer
+24+ h,full,full+u,11.377,10.355,12.447,station_to_customer
+24+ h,full+u,full+u+e,6.6322,5.4502,7.8272,station_to_customer

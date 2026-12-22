@@ -1,0 +1,14 @@
+{
+ "ship_to_station": {
+  "parcels": 293215,
+  "dropped_negative": 14,
+  "cut_at_maxh": 128,
+  "rows": 6676544
+ },
+ "station_to_customer": {
+  "parcels": 292722,
+  "dropped_negative": 507,
+  "cut_at_maxh": 159,
+  "rows": 2250288
+ }
+}
