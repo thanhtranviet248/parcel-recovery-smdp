@@ -6,11 +6,11 @@
 !/requirements.txt
 !/analysis/
 !/results/
-!/paper_elsevier/
-/paper_elsevier/*
-!/paper_elsevier/figures/
-/paper_elsevier/figures/*
-!/paper_elsevier/figures/make_figures.py
+!/paper_springer/
+/paper_springer/*
+!/paper_springer/figures/
+/paper_springer/figures/*
+!/paper_springer/figures/make_figures.py
 !/docs/
 /docs/*
 !/docs/large_route_design.md
